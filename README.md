@@ -43,7 +43,7 @@ One honest caveat: nobody can really predict the World Cup, and these numbers re
 
 ## Does it actually work?
 
-I didn't want to just trust my own model, so I tested it on the 2022 World Cup — training it only on matches from *before* the tournament, so it couldn't cheat.
+I didn't want to just trust my own model, so I tested it on the 2022 World Cup and 2018 World Cup — training it only on matches from *before* the tournament, so it couldn't cheat.
 
 It held up well. Its simulations ranked the eventual champion (Argentina) and the eventual finalist (France) among its top three teams, and its single most-likely bracket predicted the exact Argentina–France final. Not bad for something that had never seen a 2022 result.
 
