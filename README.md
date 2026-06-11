@@ -115,5 +115,4 @@ The core pipeline already includes what it needs (`data/raw/results.csv` plus th
 ## A few honest notes
 
 - Football is hard to predict. Even the best models top out around 55–60% on individual matches, and this one is in that range. It won't see a Morocco-style fairytale coming, because genuinely, you can't.
-- The 2026 knockout uses a seeded bracket rather than FIFA's exact (and frankly bizarre) rule for slotting the eight best third-placed teams.
 - Built with Python, pandas, scikit-learn, and a lot of trial and error.
