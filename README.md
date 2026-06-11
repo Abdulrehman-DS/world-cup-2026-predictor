@@ -8,7 +8,6 @@ It forecasts the 2026 World Cup: who tops each group, how the knockout rounds pl
 
 ![Predicted knockout bracket](report/knockout_bracket.png)
 
-> These are screenshots of the dashboard (`report/worldcup_2026_report.html`). To make them show up, save your two screenshots as `report/groups.png` and `report/knockout_bracket.png`.
 
 **Jump to:** [the live dashboard](report/worldcup_2026_report.html) · [the 2026 simulation](src/simulate_2026_mc.py) · [the experiments](experiments/)
 
