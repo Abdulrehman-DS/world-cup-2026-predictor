@@ -28,14 +28,14 @@ Here are the championship odds across those 10,000 simulations:
 
 | Team | Win the World Cup | |
 |---|---:|---|
-| 🇦🇷 Argentina | **19.3%** | █████████████ |
-| 🇪🇸 Spain | **19.1%** | █████████████ |
-| 🇫🇷 France | 6.8% | █████ |
-| 🇵🇹 Portugal | 6.6% | ████ |
-| 🇲🇽 Mexico | 5.6% | ████ |
-| 🇧🇷 Brazil | 5.5% | ████ |
-| 🇩🇪 Germany | 4.4% | ███ |
-| 🇨🇴 Colombia | 3.9% | ███ |
+| Argentina | **19.3%** | █████████████ |
+| Spain | **19.1%** | █████████████ |
+| France | 6.8% | █████ |
+| Portugal | 6.6% | ████ |
+| Mexico | 5.6% | ████ |
+| Brazil | 5.5% | ████ |
+| Germany | 4.4% | ███ |
+| Colombia | 3.9% | ███ |
 
 Spain and Argentina come out neck and neck — no shock, they're the two strongest teams going in. Mexico over-performs at ~6%, almost entirely because hosts get a home-field boost (the USA and Canada do too).
 
