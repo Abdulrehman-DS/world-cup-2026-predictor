@@ -1,0 +1,22 @@
+# Raw datasets are huge (game_lineups.csv 336MB, appearances.csv 142MB) — download from Kaggle (see README).
+# The small derived files in data/clean/ ARE committed, so the prediction + dashboard run out of the box.
+data/raw/*
+!data/raw/results.csv
+
+# Generated intermediate files
+*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
