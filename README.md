@@ -2,6 +2,8 @@
 
 I wanted to see if I could predict the World Cup from scratch — no fancy tools, just past results and Python. It grew into a full machine-learning project, and the most interesting thing I learned came from *failing* to make it better (more on that below).
 
+**It got the final right.** The predicted bracket had Spain beating Argentina in the final. I published it on 11 June 2026, before the first match was played. On 19 July, [Spain beat Argentina 1-0](https://www.espn.com/story/_/id/49397462) to win the World Cup.
+
 It forecasts the 2026 World Cup: who tops each group, how the knockout rounds play out, and who ends up lifting the trophy.
 
 ![Group stage predictions](report/groups.png)
@@ -35,6 +37,8 @@ Here are the championship odds across those 10,000 simulations:
 | Brazil | 5.5% | ████ |
 | Germany | 4.4% | ███ |
 | Colombia | 3.9% | ███ |
+
+These odds and the bracket are two different views. The simulations had Argentina ahead by 0.2 points, which is almost a tie. The bracket picks the more likely winner of each match, and it gave Spain a 51% chance in the final. So the model called the right final, but the winner was close to a coin flip.
 
 Spain and Argentina come out neck and neck — no shock, they're the two strongest teams going in. Mexico over-performs at ~6%, almost entirely because hosts get a home-field boost (the USA and Canada do too).
 
